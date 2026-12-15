@@ -5,7 +5,7 @@
 **Windows 桌面端 AI 会议纪要、简历资料库模拟面试复盘与多图算法精讲助手**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square)](https://meeting.wushenyu.com/download/latest)
-[![Download](https://img.shields.io/badge/Download-v1.0.0%20Setup-4F46E5?style=flat-square)](https://meeting.wushenyu.com/download/latest)
+[![Download](https://img.shields.io/badge/Download-v1.0.2%20Setup-4F46E5?style=flat-square)](https://meeting.wushenyu.com/download/latest)
 [![Official Store](https://img.shields.io/badge/Plans%20%26%20Pricing-Official%20Store-10B981?style=flat-square)](https://meeting.wushenyu.com/buy)
 
 [立即下载 Windows 客户端 (x64)](https://meeting.wushenyu.com/download/latest) · [查看四档方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal) · [合规举报通道](https://meeting.wushenyu.com/report)
@@ -24,7 +24,7 @@
 
 - **🎯 4 大合规场景模式（听音中途随时切换，自动记忆）**
   - **通用会议助理**：精准抓取电脑系统/指定应用音频（支持仅听腾讯会议等单应用防杂音），实时转写原话并一键生成结构化 Markdown 会议纪要。
-  - **模拟面试复盘（STAR 法则）**：结合你的真实简历与项目文档，按「结论先行 → STAR 结构化要点 → 可能追问」输出复盘演练参考。
+  - **模拟面试双模式（同步参考答案比对）**：依托实时问答系统，**VIP** 支持自己输入或口述出题、参考答案同步呈现在置顶小窗/副屏供比对；**SVIP** 额外支持一键 **「AI 读资料自动出题」**，直接基于你上传的 10 万字简历与项目文档深挖追问并同步输出 STAR 参考答案（严禁编造数字）。
   - **算法与代码精讲**：按「核心思路 → 时间/空间复杂度 → 边界用例 → 完整可运行代码」系统化拆解刷题与长技术文档。
   - **英文会议双语速记**：实时输出地道英文回应参考 + 中文核心要点，适合跨境协作与全英文技术交流。
 - **📚 10 万字本机个人资料库（防数字幻觉）**
@@ -38,14 +38,14 @@
 
 ## 📦 方案与透明计费
 
-> 🔥 **新手极速体验**：提供 **¥9.9 十分钟满血 SVIP 全功能体验卡（含 ¥2 API 算力，一机永久限 1 次）**，购买月卡前可先完整实测读屏、语音、资料库与手机副屏；正式会员按等级享受读屏拼图、实时问答、个人资料库、独立网页伴侣与 API 折扣。
+> 🔥 **新手极速体验**：提供 **¥9.9 满血 SVIP 全功能体验卡（含 ¥2 API 算力，限时 10 分钟实测，一机永久限 1 次）**，购买月卡前可先完整实测模拟面试双模式、8 图读屏、10 万字资料库与手机副屏；正式会员按等级享受对应权益与 API 折扣。
 
 | 方案 | 周期定价 | API 折扣 | 设备数 | 每次读屏上限（不限总次数） | 核心解锁权益 |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **免费版 · 总结 Copilot** | **免费** | 原价 | 1 台 | — | 会议录音转写、原话时间轴、AI 结构化总结、Markdown 导出 |
 | **普通会员 · 读屏版** | ¥599 / 30天 | 95 折 | 1 台 | **2 张拼图** | 标准主力模型 + 原生截屏精讲 + 独立网页伴侣（可设密码） |
-| **VIP · 读屏 + 问答** | ¥999 / 30天 | 85 折 | 2 台 | **5 张拼图** | 进阶专家模型 + 实时听音问答 + 深入回答 + 桌面置顶小窗 + 优先通道 |
-| **SVIP · 旗舰全能版** | ¥1599 / 30天 | 70 折 | 3 台 | **8 张拼图** | 旗舰满血模型 + 10 万字个人资料库 + 鼠标侧键截屏与全局三屏翻页 + 离线 Whisper + 小窗/网页双开 |
+| **VIP · 读屏 + 问答** | ¥999 / 30天 | 85 折 | 2 台 | **5 张拼图** | 模拟面试自出题同步对照答案 + 实时听音问答 + 深入回答 + 桌面置顶小窗 + 优先通道 |
+| **SVIP · 旗舰全能版** | ¥1599 / 30天 | 70 折 | 3 台 | **8 张拼图** | 模拟面试双模式（AI 读上传资料自动出题 + 自出题同步比对）+ 10 万字资料库 + 侧键截屏与三屏翻页 + 离线语音 + 旗舰模型 |
 
 👉 最新实时定价详见：[官方购卡与充值中心](https://meeting.wushenyu.com/buy)
 
@@ -53,7 +53,7 @@
 
 ## 🚀 3 步快速开始
 
-1. 下载并安装 Windows 10/11（64位）客户端：[MeetingCopilot-Customer-1.0.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
+1. 下载并安装 Windows 10/11（64位）客户端：[MeetingCopilot-Customer-1.0.2-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
 2. 打开客户端使用个人邮箱注册登录（为防止滥用，每台电脑限注册 1 个账号）
 3. 点击右上角「余额 / 升级」按钮粘贴卡密或扫码下单，立即生效
 
