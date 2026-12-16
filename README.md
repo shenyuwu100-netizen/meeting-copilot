@@ -2,14 +2,14 @@
 
 # Meeting Copilot
 
-**3.2 MB 纯原生 Rust 桌面端（中英双语）：9 大会议进程直采、PDF/Word 简历模拟面试、反数字幻觉标黄与三屏读屏助手**
+**3.2 MB 纯原生 Rust 双平台桌面端（Windows + macOS · 中英双语）：9 大会议进程直采、PDF/Word 简历模拟面试、反数字幻觉标黄与三屏读屏助手**
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64%20%7C%20macOS%20Ready-0078D6?style=flat-square)](https://meeting.wushenyu.com/download/latest)
-[![Download](https://img.shields.io/badge/Download-v1.2.0%20Setup-4F46E5?style=flat-square)](https://meeting.wushenyu.com/download/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS%2013%2B%20Universal-0078D6?style=flat-square)](https://meeting.wushenyu.com)
+[![Download](https://img.shields.io/badge/Download-v1.3.0%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
 [![Official Site](https://img.shields.io/badge/Homepage-meeting.wushenyu.com-10B981?style=flat-square)](https://meeting.wushenyu.com)
 [![English](https://img.shields.io/badge/Global-English%20Edition-6366F1?style=flat-square)](https://meeting.wushenyu.com/en)
 
-[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [立即下载 Windows 客户端 (v1.2.0 x64)](https://meeting.wushenyu.com/download/latest) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal) · [合规举报通道](https://meeting.wushenyu.com/report)
+[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [下载 Windows 版 (v1.3.0 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.3.0 M芯片/Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
 
 <br />
 
@@ -34,8 +34,9 @@
 - **📱 SVIP 手机 / iPad / Mac 独立网页伴侣 `/view`（中英双语 + 遥控/触控双翻页 + 防息屏护眼）**
   - 走**公网加密 SSE**（学校/公司隔离 Wi-Fi 或手机 5G 均秒连），离线生成二维码（自动同步双语参数 `?lang=en`）+ 12 位口令 + 独立访问密码 + 一键踢人。
   - 电脑 `PageUp` / `PageDown`（小键盘使用前关闭 `NumLock`，可改键）可全局遥控手机/平板代码翻页；手机与平板自身也支持**左右滑动手势、底部固定拇指翻页栏、暗黑护眼模式与防息屏常亮**。
-- **⚡ 3.2 MB 极速原生客户端 + 超低语音成本 + macOS 原生架构就绪**
-  - 云端语音仅 **¥0.05/分钟**（同类竞品 1/6），SVIP 更内置**本地常驻离线 Whisper（0 语音费）**；模拟面试问答、读屏记录与长会议分段总结均支持**一键导出结构化 Markdown 复盘手册**；v1.2.0 已完成 macOS 原生抽象层（Keychain / 进程树 / `screencapture`）与自动化 DMG 构建流水线准备，Mac / iPad / iPhone 现已可直接通过 `/view` 联动使用。
+- **⚡ 3.2 MB 极速原生客户端 + 超低语音成本 + macOS 13+ 原生通用版正式上线**
+  - 云端语音仅 **¥0.05/分钟**（同类竞品 1/6），SVIP 更内置**本地常驻离线 Whisper（0 语音费）**；模拟面试问答、读屏记录与长会议分段总结均支持**一键导出结构化 Markdown 复盘手册**；
+  - **v1.3.0 正式发布 macOS 13+ Universal 通用版（Apple Silicon M 芯片 & Intel 原生支持）**：内置原生 `ScreenCaptureKit` 免虚拟声卡系统/定向进程采音（无需安装 BlackHole 等虚拟声卡）与 `CoreGraphics` 全局键盘/鼠标侧键快捷键，同时所有核心指令模板均已迁移至服务端加固运行。
 
 ---
 
@@ -56,10 +57,15 @@
 
 ---
 
-## 🚀 3 步快速开始（v1.2.0）
+## 🚀 3 步快速开始（v1.3.0 双平台正式版）
 
-1. 下载并安装 Windows 10/11（64 位）客户端（3.21 MB）：[MeetingCopilot-Customer-1.2.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
-   - SHA-256：`03046c54f55a0a7bbed840b99ad9662e53530d6d18956dde7a24b9d89b12e791`
+1. 按系统下载对应安装包（已内置正式服务器地址，零源码闭源分发）：
+   - **Windows 10/11 (x64 · 3.22 MB)**：[MeetingCopilot-Customer-1.3.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
+     - SHA-256：`02007d824ffa308544d460217c88668ff330e28188c24d41b88cda4b381635f7`
+     - 首次运行如遇 Windows SmartScreen 提示，点「更多信息」→「仍要运行」即可。
+   - **macOS 13+ Universal (M 芯片 & Intel 通用 · 8.09 MB)**：[MeetingCopilot-Customer-1.3.0-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
+     - SHA-256：`91fef52cc61b300b7aa7d064f4ac9c132b4ad5b48f15661d4cfa69202882c5af`
+     - 首次打开未公证应用时，请右键点击图标选「打开」（或在「系统设置 → 隐私与安全性」点「仍要打开」），听音时按引导允许「屏幕录制与系统音频录制」权限即可。
 2. 打开客户端右上角可随时切换 **中文 / EN**，使用个人邮箱注册登录（新设备自动到账 **¥1 启动算力**，一机限注册 1 个账号）
 3. 点击右上角「余额 / 升级」粘贴卡密或下单，体验卡支持准备就绪后再主动点击开始计时
 
