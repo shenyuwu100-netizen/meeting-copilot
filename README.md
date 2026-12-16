@@ -5,11 +5,11 @@
 **3.2 MB 纯原生 Rust 双平台桌面端（Windows + macOS · 中英双语）：9 大会议进程直采、PDF/Word 简历模拟面试、反数字幻觉标黄与三屏读屏助手**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS%2013%2B%20Universal-0078D6?style=flat-square)](https://meeting.wushenyu.com)
-[![Download](https://img.shields.io/badge/Download-v1.3.0%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
+[![Download](https://img.shields.io/badge/Download-v1.3.1%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
 [![Official Site](https://img.shields.io/badge/Homepage-meeting.wushenyu.com-10B981?style=flat-square)](https://meeting.wushenyu.com)
 [![English](https://img.shields.io/badge/Global-English%20Edition-6366F1?style=flat-square)](https://meeting.wushenyu.com/en)
 
-[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [下载 Windows 版 (v1.3.0 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.3.0 M芯片/Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
+[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [下载 Windows 版 (v1.3.1 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.3.1 M芯片/Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
 
 <br />
 
@@ -19,7 +19,7 @@
 
 ---
 
-> **说明**：本仓库为 **Meeting Copilot** 官方产品介绍、版本发布说明与用户需求反馈仓库（闭源商业软件，不含源代码）。内置 **中文 / English 双语界面一键切换**；新设备首次注册即赠 **¥1 启动算力**，所有正式月卡与冲刺卡均自带启动算力，**无需自备 OpenAI API Key 或配置代理，开通即用**。
+> **说明**：本仓库为 **Meeting Copilot** 官方产品介绍、版本发布说明与用户需求反馈仓库（闭源商业软件，不含源代码）。内置 **中文 / English 双语界面一键切换**，且支持 **8 种 AI 输出语言（简体中文 / English / 日本語 / 한국어 / Español / Français / Deutsch / Português）**独立切换；新设备首次注册即赠 **¥1 启动算力**，所有正式月卡与冲刺卡均自带启动算力，**无需自备 OpenAI API Key 或配置代理，开通即用**。
 
 ## ✨ 6 大原生 Rust 工程亮点（区别于 200 MB 网页壳子）
 
@@ -57,14 +57,14 @@
 
 ---
 
-## 🚀 3 步快速开始（v1.3.0 双平台正式版）
+## 🚀 3 步快速开始（v1.3.1 双平台正式版）
 
 1. 按系统下载对应安装包（已内置正式服务器地址，零源码闭源分发）：
-   - **Windows 10/11 (x64 · 3.22 MB)**：[MeetingCopilot-Customer-1.3.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
-     - SHA-256：`02007d824ffa308544d460217c88668ff330e28188c24d41b88cda4b381635f7`
+   - **Windows 10/11 (x64 · 3.22 MB)**：[MeetingCopilot-Customer-1.3.1-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
+     - SHA-256：`b4d5f27fbb65ab55bd4362f677e55f6d9d8717c76e312e28017deed00ee75104`
      - 首次运行如遇 Windows SmartScreen 提示，点「更多信息」→「仍要运行」即可。
-   - **macOS 13+ Universal (M 芯片 & Intel 通用 · 8.09 MB)**：[MeetingCopilot-Customer-1.3.0-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
-     - SHA-256：`91fef52cc61b300b7aa7d064f4ac9c132b4ad5b48f15661d4cfa69202882c5af`
+   - **macOS 13+ Universal (M 芯片 & Intel 通用 · 8.09 MB)**：[MeetingCopilot-Customer-1.3.1-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
+     - SHA-256：`1ee9786ea6e189155ea1ab36c8480e3d5f4d540b7bb0174642aa6d5d3c37af7f`
      - 首次打开未公证应用时，请右键点击图标选「打开」（或在「系统设置 → 隐私与安全性」点「仍要打开」），听音时按引导允许「屏幕录制与系统音频录制」权限即可。
 2. 打开客户端右上角可随时切换 **中文 / EN**，使用个人邮箱注册登录（新设备自动到账 **¥1 启动算力**，一机限注册 1 个账号）
 3. 点击右上角「余额 / 升级」粘贴卡密或下单，体验卡支持准备就绪后再主动点击开始计时
