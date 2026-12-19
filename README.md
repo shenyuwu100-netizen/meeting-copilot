@@ -5,11 +5,11 @@
 **Windows + macOS 原生 Rust 桌面端 · 中英双语界面 · 会议转写与总结、简历模拟面试、读屏复盘与扫码副屏**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS%2013%2B%20Universal-0078D6?style=flat-square)](https://meeting.wushenyu.com)
-[![Download](https://img.shields.io/badge/Download-v1.4.0%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
+[![Download](https://img.shields.io/badge/Download-v1.5.0%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
 [![Official Site](https://img.shields.io/badge/Homepage-meeting.wushenyu.com-10B981?style=flat-square)](https://meeting.wushenyu.com)
 [![English](https://img.shields.io/badge/Global-English%20Edition-6366F1?style=flat-square)](https://meeting.wushenyu.com/en)
 
-[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [下载 Windows 版 (v1.4.0 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.4.0 Apple Silicon / Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
+[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [下载 Windows 版 (v1.5.0 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.5.0 Apple Silicon / Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
 
 <br />
 
@@ -25,14 +25,15 @@
 
 ## 🆕 近期更新
 
-### v1.4.0 · 实时音量诊断、回答一键追问、读屏粘贴导图与本地历史搜索（2026-12-20）
+### v1.5.0 · 独立模拟面试演练闭环（先答后评 + 四维评分卡）与纯模拟合规版（2026-12-20）
 
-- **实时音量表与 10 秒静默诊断**。听音中实时显示播放信号强度条；若连续 10 秒未检测到声音，温和提示排查会议静音或音源选择，支持一键直达音源设置。
-- **回答一键追问栏与读屏免重传追问**。实时问答完成后可一键触发「展开细节」「30 秒口播版」「结合资料举例」；截屏读题支持预设目标编程语言（Python / C++ / Java / Go / TypeScript），并可在答案下方免重传截图直接流式追问「补复杂度与边界用例」或「换语言重写」。
-- **读屏支持粘贴与拖拽导入截图**。除快捷键与鼠标侧键外，截屏读题页现已支持 `Ctrl+V` / `Cmd+V` 粘贴剪贴板图片、拖拽图片与本地文件导入，与连续暂存队列无缝混用。
-- **分账号本地历史持久化搜索与数字防误报**。已完成问答与读屏记录按账号本地留存（最多 60 条），支持跨重启保留、关键词检索与二次确认清空；同时消除 `P50/P95/P99`、`HTTP/1.1`、`SHA-256`、`FP16` 等常见技术标识符的数字误报。
+- **独立「模拟面试」工作区（先答后评实战闭环）**。支持按简历深挖、项目架构、算法与手撕、行为面 STAR 四大方向出题（不提前剧透答案），也支持自拟题目练习；内置答题计时器，提交回答后由 AI 面试官按**技术深度 / STAR 结构 / 事实准确度 / 表达精炼度**四维可视化打分、逐条指明逻辑与数据漏洞、给出基于真实简历的高分改写版，并支持一键针对面试官追问进入下一轮深挖与导出含均分统计的 Markdown 复盘报告。
+- **纯模拟面试合规版（Mock Interview Edition）**。支持通过套餐权限或服务端配置切换为仅含「模拟面试 + 个人资料库 + 复盘导出」的合规练习版（服务端强制隔离听音、截屏与副屏接口），也支持完整版用户一键预览合规版界面。
 
 ### 此前更新
+
+- **v1.4.0 · 实时音量诊断、回答一键追问、读屏粘贴导图与本地历史搜索**（2026-12-20）
+  新增实时播放音量条与 10 秒静默排查提示、实时问答与读屏一键追问栏（展开细节 / 30 秒口播 / 结合资料举例 / 复杂度与边界用例 / 换语言重写）、目标编程语言选择、`Ctrl+V` / `Cmd+V` 粘贴与拖拽导入截图、分账号本地历史搜索与清空，并消除 `P50/P95/P99` 等常见技术标识符数字误报。
 
 - **v1.3.6 · 热词防复读、口语同音容错与计费加固**（2026-12-19）
   新增三层热词防复读与 1.8 秒短尾保护（自动识别并单次免重复计费重解码），增强实时口语同音歧义容错与流式终态计费防护。
@@ -85,14 +86,14 @@
 
 ---
 
-## 🚀 下载与快速开始（v1.4.0）
+## 🚀 下载与快速开始（v1.5.0）
 
-- **Windows 10/11 x64**（3,422,711 字节）
-  - [MeetingCopilot-Customer-1.4.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
-  - SHA-256：`16a7b13274c41ed352942b3aa7fc1db930f8a568c75f7a6e3a27e6c75c7be067`
-- **macOS 13+ Universal（Apple Silicon 与 Intel）**（8,617,723 字节）
-  - [MeetingCopilot-Customer-1.4.0-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
-  - SHA-256：`4fd1cc5ac3bbe8b9e50677b14982fe76229408e5c5656a06411883d8c5913447`
+- **Windows 10/11 x64**（3,430,220 字节）
+  - [MeetingCopilot-Customer-1.5.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
+  - SHA-256：`7db78dcca9360ad0cbb856f1f3e640e79ef94294092688b70a8886b174e82dd1`
+- **macOS 13+ Universal（Apple Silicon 与 Intel）**（8,630,263 字节）
+  - [MeetingCopilot-Customer-1.5.0-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
+  - SHA-256：`73911018cd1984a7fcf7c8cc0d59c938cb14b7758133c19659c4b1bc130edd82`
 
 安装前请核对文件大小与 SHA-256。安装后使用邮箱注册或登录，新设备首次注册赠 **¥1 启动算力**。如需兑卡，可在注册时填写，或登录后进入「余额 / 升级」兑换。
 
