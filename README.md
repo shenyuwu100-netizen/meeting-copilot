@@ -2,14 +2,14 @@
 
 # Meeting Copilot
 
-**Windows + macOS 原生 Rust 桌面端 · 中英双语界面 · 会议转写与总结、简历模拟面试、读屏复盘与扫码副屏**
+**Windows + macOS 原生 Rust 桌面端 · 独立 AI 模拟面试工作台 × 极简实时会议听音、多图粘贴读屏与扫码副屏**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS%2013%2B%20Universal-0078D6?style=flat-square)](https://meeting.wushenyu.com)
-[![Download](https://img.shields.io/badge/Download-v1.5.0%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
+[![Download](https://img.shields.io/badge/Download-v1.5.1%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
 [![Official Site](https://img.shields.io/badge/Homepage-meeting.wushenyu.com-10B981?style=flat-square)](https://meeting.wushenyu.com)
 [![English](https://img.shields.io/badge/Global-English%20Edition-6366F1?style=flat-square)](https://meeting.wushenyu.com/en)
 
-[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [下载 Windows 版 (v1.5.0 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.5.0 Apple Silicon / Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
+[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [下载 Windows 版 (v1.5.1 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.5.1 Apple Silicon / Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
 
 <br />
 
@@ -24,6 +24,12 @@
 > 本仓库用于发布 **Meeting Copilot** 产品介绍与版本说明，并收集用户反馈。桌面客户端为闭源商业软件，使用云端服务无需自备密钥或配置代理。界面可在中文和 English 之间切换，AI 输出语言可单独选择简体中文、English、日本語、한국어、Español、Français、Deutsch 或 Português。
 
 ## 🆕 近期更新
+
+### v1.5.1 · 模拟面试与实时辅助彻底分离、桌面端极简交互与亮点介绍页升级（2026-12-20）
+
+- **两大模式彻底分栏隔离**。左侧导航明确分为 **「实时辅助」**（实时问答、截屏读题、会议总结）与 **「模拟面试」**（模拟面试、个人资料库）两组，历史记录严格互不串台（清空实时问答不误删模拟面试记录）；纯模拟合规版入口收敛至侧栏底部。
+- **客户端大幅精简，上手更顺手**。模拟面试顶栏收拢为单行 5 控，首次进入展示极简居中欢迎卡，提交作答后表单自动折叠为单行状态条，将大屏留给四维评分卡与高分改写；截屏读题移除冗余控件保持单行。
+- **登录页与中英文官网突出核心亮点**。客户端登录页与官网首屏/卡片 01 均将**独立模拟面试工作台（先答后评 + 四维评分卡 + 简历高分改写 + 多轮追问 + 纯模拟合规版）**放在最醒目位置展示。
 
 ### v1.5.0 · 独立模拟面试演练闭环（先答后评 + 四维评分卡）与纯模拟合规版（2026-12-20）
 
@@ -50,22 +56,22 @@
 - **v1.3.2 · 云端 GPU 常驻热识别**（2026-12-16）
   语音识别引擎在云端常驻并预热，减少每段音频开始转写前的等待。GPU 异常时自动切换到 CPU。长问题中途停顿后可合并续说内容，也能更好地识别繁体问句、口语补充和更正。
 
-## ✨ 6 大原生桌面端亮点
+## ✨ 6 大原生桌面端核心亮点
 
-- **🎧 免虚拟声卡 · 按应用采音**
-  - 支持腾讯会议、飞书、Zoom、钉钉、Teams、Slack、Webex 和 Google Meet（Chrome / Edge）等。Windows 使用 WASAPI，macOS 13+ 使用 ScreenCaptureKit。
+- **🎯 独立模拟面试工作台：先答后评、四维评分卡与纯模拟合规版**
+  - 与实时问答彻底分栏隔离、历史互不串台。导入简历后按「简历深挖 / 项目架构 / 算法手撕 / 行为面 STAR」出题（不提前剧透答案），也支持自拟题目练习；提交作答后即时生成**四维可视化评分卡**（技术深度 / STAR 结构 / 事实准确度 / 表达精炼度）、逐条漏洞剖析、严格基于本人经历的高分改写与多轮深挖追问，并支持一键切换或独立部署**纯模拟合规版**。
+- **🎧 免虚拟声卡 · 按应用定向采音 + 实时音量诊断**
+  - 支持腾讯会议、飞书、Zoom、钉钉、Teams、Slack、Webex 和 Google Meet（Chrome / Edge）等。Windows 使用 WASAPI，macOS 13+ 使用 ScreenCaptureKit，内置实时音量电平表与 10 秒静默排查提示。
   - **采音范围以应用为单位**，无法区分同一应用里的不同参会者或同一浏览器里的多个标签页。使用网页会议时，建议先暂停其他标签页的音频。
-- **🛡️ 数字核验提醒与本机资料库**
-  - 可拖入 `.pdf`、`.docx`、`.txt` 或 `.md` 简历与项目文档。模拟面试支持自拟问题、按资料出题和追问。回答中缺少资料或上下文佐证的数字会标黄，便于逐项核实。
-- **🧠 本地判断问句是否说完**
-  - 识别未说完的半句和分条补充的条件，减少停顿时提前作答。追问和更正会沿用前文仍有效的条件。
-- **🖱️ 鼠标侧键连续截图**
-  - 默认用下侧键暂存、上侧键截屏并提交，可自定义按键。主窗口和置顶小窗同步显示暂存张数。普通版、VIP、SVIP 每次分别可组合 3、5、8 张截图。
-- **📱 SVIP 网页伴侣 · 电脑遥控与触控翻页**
+- **🛡️ 代码级数字核验提醒 + 本机资料库 + 8 语输出**
+  - 可拖入 `.pdf`、`.docx`、`.txt` 或 `.md` 简历与项目文档（原文仅存本机）。回答中缺少资料或上下文佐证的数字自动标黄（已排除 `P99 / HTTP/1.1 / C++20` 等技术标识误报），并支持 8 种输出语言独立切换。
+- **🖱️ 鼠标侧键连截 + `Ctrl+V` 粘贴读题 + 选语言免重传追问**
+  - 标配鼠标侧键瞬隐截屏（普通/VIP/SVIP 每次支持 3/5/8 张拼图、总次数不限），也支持直接剪贴板粘贴、拖拽或选图；支持指定目标编程语言，出答后一键补复杂度/边界用例或换语言重写，无需重传截图。
+- **📱 SVIP 网页伴侣 `/view` · 电脑遥控与触控双翻页**
   - 手机、iPad 或 Mac 可通过网页伴侣 `/view` 同步查看内容，无需与电脑连接同一 Wi-Fi。可设置独立访问密码或断开已连接的设备。
   - 在电脑上按 `PageUp` / `PageDown` 遥控翻页，也可在手机和平板上左右滑动或使用底部翻页栏。支持深色模式与屏幕常亮。
-- **⚡ 云端转写、本地离线识别与复盘导出**
-  - 云端语音识别按 **¥0.05/分钟** 计费。SVIP 可使用本地离线 Whisper，免语音识别费。模拟面试问答、读屏记录与长会议分段总结均可导出为 Markdown。
+- **⚡ 停顿续说防抢答 + 离线 Whisper + 本地检索与 Markdown 导出**
+  - 自动合并未说完的半句与多条件追问；云端语音识别按 **¥0.05/分钟** 计费，SVIP 可使用本地离线 Whisper（免语音识别费）。模拟面试、读屏记录与会议总结均按账号本地持久化保存，支持搜索与一键导出 Markdown。
 
 ---
 
@@ -86,14 +92,14 @@
 
 ---
 
-## 🚀 下载与快速开始（v1.5.0）
+## 🚀 下载与快速开始（v1.5.1）
 
-- **Windows 10/11 x64**（3,430,220 字节）
-  - [MeetingCopilot-Customer-1.5.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
-  - SHA-256：`7db78dcca9360ad0cbb856f1f3e640e79ef94294092688b70a8886b174e82dd1`
-- **macOS 13+ Universal（Apple Silicon 与 Intel）**（8,630,263 字节）
-  - [MeetingCopilot-Customer-1.5.0-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
-  - SHA-256：`73911018cd1984a7fcf7c8cc0d59c938cb14b7758133c19659c4b1bc130edd82`
+- **Windows 10/11 x64**（3,431,099 字节）
+  - [MeetingCopilot-Customer-1.5.1-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
+  - SHA-256：`d7d1666c7ff90d3e6c1b7687a2cdeec151e96165c3c49d3b4c8f2c259a9b07dd`
+- **macOS 13+ Universal（Apple Silicon 与 Intel）**（8,633,854 字节）
+  - [MeetingCopilot-Customer-1.5.1-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
+  - SHA-256：`5d6cbc0359a68e4c3d1d34573f7d38b8bc147cc3c48f124af69738e632dd2682`
 
 安装前请核对文件大小与 SHA-256。安装后使用邮箱注册或登录，新设备首次注册赠 **¥1 启动算力**。如需兑卡，可在注册时填写，或登录后进入「余额 / 升级」兑换。
 
