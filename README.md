@@ -5,11 +5,11 @@
 **Windows + macOS 原生 Rust 桌面端 · 独立 AI 模拟面试工作台 × 极简实时会议听音、多图粘贴读屏与扫码副屏**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS%2013%2B%20Universal-0078D6?style=flat-square)](https://meeting.wushenyu.com)
-[![Download](https://img.shields.io/badge/Download-v1.8.0%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
+[![Download](https://img.shields.io/badge/Download-v1.9.0%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
 [![Official Site](https://img.shields.io/badge/Homepage-meeting.wushenyu.com-10B981?style=flat-square)](https://meeting.wushenyu.com)
 [![English](https://img.shields.io/badge/Global-English%20Edition-6366F1?style=flat-square)](https://meeting.wushenyu.com/en)
 
-[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [合作评测沙盒 (/partner)](https://meeting.wushenyu.com/partner) · [下载 Windows 版 (v1.8.0 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.8.0 Apple Silicon / Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
+[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [合作评测沙盒 (/partner)](https://meeting.wushenyu.com/partner) · [下载 Windows 版 (v1.9.0 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.9.0 Apple Silicon / Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
 
 <br />
 
@@ -24,6 +24,12 @@
 > 本仓库用于发布 **Meeting Copilot** 产品介绍与版本说明，并收集用户反馈。桌面客户端为闭源商业软件，使用云端服务无需自备密钥或配置代理。界面可在中文和 English 之间切换，AI 输出语言可单独选择简体中文、English、日本語、한국어、Español、Français、Deutsch 或 Português。
 
 ## 🆕 近期更新
+
+### v1.9.0 · 跨工作区转练存题闭环、口述回放与语速诊断、同题进步对比与薄弱题重练队列（2026-12-21）
+
+- **跨工作区学习闭环**：实时问答与截屏读题底栏新增一键 **「转模拟重练」** 与 **「存进题库」**（模拟面试考题也支持一键收藏），将实战或刷题遇到的高频难题直接纳入个人题库反复演练。
+- **本机口述回放 + 实时语速节奏诊断**：模拟面试语音口述后可直接在页面内回听本机 WAV 录音（仅存内存不落盘），并实时按中文字/分或英文 WPM 提示语速节奏是否过快或偏慢。
+- **同题进步幅度（`▲ +Δ`）与待巩固低分题队列**：重练同一考题时四维评分卡自动展示较上次的提分幅度；能力画像新增 **「待巩固薄弱考题（< 7.5 分）」** 列表与一键「立即重练」，提分达标后自动移出队列。
 
 ### v1.8.0 · 全工作区与副屏富文本 Markdown 排版、模拟面试实时电平/一键重答与官网合作评测沙盒（2026-12-21）
 
@@ -110,14 +116,14 @@
 
 ---
 
-## 🚀 下载与快速开始（v1.8.0）
+## 🚀 下载与快速开始（v1.9.0）
 
-- **Windows 10/11 x64**（3,444,922 字节）
-  - [MeetingCopilot-Customer-1.8.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
-  - SHA-256：`f95c813ed21691786cbba3341e38c3118730707be2f83dffea86580436ccad62`
-- **macOS 13+ Universal（Apple Silicon 与 Intel）**（8,661,177 字节）
-  - [MeetingCopilot-Customer-1.8.0-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
-  - SHA-256：`f1e580106dad8a4e114a1f67cce681ed59a4c255e1a1e882e5afa100781199e2`
+- **Windows 10/11 x64**（3,447,299 字节）
+  - [MeetingCopilot-Customer-1.9.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
+  - SHA-256：`bcb041727c97c92a80b5cdd96c39d867f746b5b2a21006cc8d5fa36b2553a323`
+- **macOS 13+ Universal（Apple Silicon 与 Intel）**（8,665,148 字节）
+  - [MeetingCopilot-Customer-1.9.0-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
+  - SHA-256：`7853765bc6f19ae911b8dc6b54c0c9408380075f3f3e5f7881008ecf1bd24464`
 
 安装前请核对文件大小与 SHA-256。安装后使用邮箱注册或登录，新设备首次注册赠 **¥1 启动算力**。如需兑卡，可在注册时填写，或登录后进入「余额 / 升级」兑换。
 
