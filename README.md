@@ -5,11 +5,11 @@
 **Windows + macOS 原生 Rust 桌面端 · 独立 AI 模拟面试工作台 × 极简实时会议听音、多图粘贴读屏与扫码副屏**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS%2013%2B%20Universal-0078D6?style=flat-square)](https://meeting.wushenyu.com)
-[![Download](https://img.shields.io/badge/Download-v1.5.1%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
+[![Download](https://img.shields.io/badge/Download-v1.6.0%20Win%20%2F%20Mac-4F46E5?style=flat-square)](https://meeting.wushenyu.com)
 [![Official Site](https://img.shields.io/badge/Homepage-meeting.wushenyu.com-10B981?style=flat-square)](https://meeting.wushenyu.com)
 [![English](https://img.shields.io/badge/Global-English%20Edition-6366F1?style=flat-square)](https://meeting.wushenyu.com/en)
 
-[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [下载 Windows 版 (v1.5.1 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.5.1 Apple Silicon / Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
+[中文官网](https://meeting.wushenyu.com) · [English Global Site](https://meeting.wushenyu.com/en) · [下载 Windows 版 (v1.6.0 x64)](https://meeting.wushenyu.com/download/latest) · [下载 macOS 版 (v1.6.0 Apple Silicon / Intel 通用 .dmg)](https://meeting.wushenyu.com/download/mac) · [限量首发方案与算力卡](https://meeting.wushenyu.com/buy) · [服务协议与隐私政策](https://meeting.wushenyu.com/legal)
 
 <br />
 
@@ -24,6 +24,12 @@
 > 本仓库用于发布 **Meeting Copilot** 产品介绍与版本说明，并收集用户反馈。桌面客户端为闭源商业软件，使用云端服务无需自备密钥或配置代理。界面可在中文和 English 之间切换，AI 输出语言可单独选择简体中文、English、日本語、한국어、Español、Français、Deutsch 或 Português。
 
 ## 🆕 近期更新
+
+### v1.6.0 · 模拟面试岗位 JD 靶向、多轮能力画像、一键复制改写与多语隔离加固（2026-12-20）
+
+- **目标岗位 JD 与面试官风格**：模拟面试支持粘贴最高 3,000 字目标岗位 JD（仅存本机）并切换「标准务实 / 大厂高压深挖 / 温和引导」三种风格，AI 自动围绕个人简历与 JD 缺口靶向出题和打分。
+- **多轮能力画像与薄弱项定向出题**：跨轮自动聚合四维能力平均分、展示近期评分走势，定位最弱维度并支持一键「针对薄弱项出题」；导出 Markdown 复盘自动附带岗位目标与四维均分汇总表。
+- **一键复制高分改写版与多语隔离加固**：点评页可直接一键复制纯高分改写口述稿；加固英文/日文等非中文输出语言隔离，中文简历下英文模拟面试实测 `0` 汉字渗漏。
 
 ### v1.5.1 · 模拟面试与实时辅助彻底分离、桌面端极简交互与亮点介绍页升级（2026-12-20）
 
@@ -92,14 +98,14 @@
 
 ---
 
-## 🚀 下载与快速开始（v1.5.1）
+## 🚀 下载与快速开始（v1.6.0）
 
-- **Windows 10/11 x64**（3,431,099 字节）
-  - [MeetingCopilot-Customer-1.5.1-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
-  - SHA-256：`d7d1666c7ff90d3e6c1b7687a2cdeec151e96165c3c49d3b4c8f2c259a9b07dd`
-- **macOS 13+ Universal（Apple Silicon 与 Intel）**（8,633,854 字节）
-  - [MeetingCopilot-Customer-1.5.1-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
-  - SHA-256：`5d6cbc0359a68e4c3d1d34573f7d38b8bc147cc3c48f124af69738e632dd2682`
+- **Windows 10/11 x64**（3,432,922 字节）
+  - [MeetingCopilot-Customer-1.6.0-x64-setup.exe](https://meeting.wushenyu.com/download/latest)
+  - SHA-256：`28f7b2e1b6c4268c9e65d8cd12166658d8d86aa03bfef59ddf02d657e8177538`
+- **macOS 13+ Universal（Apple Silicon 与 Intel）**（8,638,515 字节）
+  - [MeetingCopilot-Customer-1.6.0-macos-universal.dmg](https://meeting.wushenyu.com/download/mac)
+  - SHA-256：`e1fd97a3c090c71471b27f264b5d52b056bd1de01cfd6ce3e50e245a2d860b50`
 
 安装前请核对文件大小与 SHA-256。安装后使用邮箱注册或登录，新设备首次注册赠 **¥1 启动算力**。如需兑卡，可在注册时填写，或登录后进入「余额 / 升级」兑换。
 
